@@ -1,0 +1,16 @@
+{
+  "projectId": "ecd840e6-4222-4baf-8f0f-3a4f98b9903f",
+  "name": "라벨 연습 Python",
+  "projectPath": "C:\\DEV\\label-practice-python",
+  "workflow": {
+    "version": "1.0",
+    "initialStage": "접수"
+  },
+  "execution": {
+    "targetFile": "src/normalize_labels.py",
+    "model": "gpt-6.1-sol",
+    "maxAttempts": 8,
+    "maxIdenticalFailures": 3,
+    "maxSeconds": 1800
+  }
+}

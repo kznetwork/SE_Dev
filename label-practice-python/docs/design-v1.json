@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    {
+      "task": "Python 라벨 정규화 구현을 src에 두고 기존 함수 import와 명령행 실행을 유지한다.",
+      "acceptance": "요구사항 문서의 라벨 정규화 검증을 통과한다. 기존 CLI와 src CLI에서 예제 입력을 실행하면 beta와 alpha가 순서대로 한 줄씩 출력된다.",
+      "verify": "python -B -m unittest discover -s tests -v"
+    }
+  ]
+}
